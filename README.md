@@ -296,3 +296,5 @@ Changing the schema: adjust the file in `server/src/db/schema/`, then `pnpm --fi
 | Daemon does not start after a reboot | `loginctl show-user $USER -p Linger` must show `yes`, otherwise `sudo loginctl enable-linger $USER`. |
 | A command cannot find a program | The service uses the PATH from `~/.config/device-mcp/env` (macOS: from the plist). Run the install script again if your PATH has changed. |
 | claude.ai reports an auth error | The URL must end in `/mcp`, header value `Bearer ` plus the token (with a space). |
+
+[![M8ven Score](https://m8ven.ai/badge/mcp/onem0-device-mcp-server-9gnkju?v=3e34f0d15968ea7de2f558bf07886b0b)](https://m8ven.ai/mcp/onem0-device-mcp-server-9gnkju?s=readme)
